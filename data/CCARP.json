@@ -1,0 +1,510 @@
+{
+  "topic": "CCAR-P Terminology",
+  "description": "Vocabulary set covering system architecture, AI/LLM workflows, retrieval/RAG, evaluation, legal/insurance compliance, and risk management terms from the CCAR-P exam.",
+  "words": [
+    {
+      "id": 1,
+      "word": "triage",
+      "type": "Noun / Verb",
+      "ipa": "/ˈtriː.ɑːʒ/",
+      "meaning": "Phân loại ưu tiên xử lý / cách đọc (sàng lọc và xếp thứ tự xử lý theo mức độ quan trọng hoặc khẩn cấp)",
+      "example": "The intake pipeline performs rapid triage on incoming requests before routing them to specialized handlers.",
+      "audio": ""
+    },
+    {
+      "id": 2,
+      "word": "capability decompose",
+      "type": "Verb phrase",
+      "ipa": "/ˌkeɪ.pəˈbɪl.ə.ti ˌdiː.kəmˈpəʊz/",
+      "meaning": "Phân rã hệ thống theo năng lực (chia một hệ thống lớn thành các module hoặc năng lực độc lập, rõ trách nhiệm)",
+      "example": "Teams capability decompose the platform into ingestion, retrieval, and reasoning services.",
+      "audio": ""
+    },
+    {
+      "id": 3,
+      "word": "sound architectural practice",
+      "type": "Noun phrase",
+      "ipa": "/saʊnd ˌɑː.kɪˈtek.tʃər.əl ˈpræk.tɪs/",
+      "meaning": "Cách phân rã hệ thống tốt / thông lệ kiến trúc chuẩn xác và bền vững",
+      "example": "Isolating state and defining clear boundaries is a sound architectural practice in distributed systems.",
+      "audio": ""
+    },
+    {
+      "id": 4,
+      "word": "absorbs bursty traffic",
+      "type": "Verb phrase",
+      "ipa": "/əbˈzɔːbz ˈbɜː.sti ˈtræf.ɪk/",
+      "meaning": "Hấp thụ các đợt tăng tải đột biến",
+      "example": "A message queue helps the service absorb bursty traffic during peak hours without dropping requests.",
+      "audio": ""
+    },
+    {
+      "id": 5,
+      "word": "intake layer",
+      "type": "Noun phrase",
+      "ipa": "/ˈɪn.teɪk ˈleɪ.ər/",
+      "meaning": "Lớp tiếp nhận (tầng đầu vào nhận, xác thực và điều phối yêu cầu hoặc dữ liệu ban đầu)",
+      "example": "All external API calls and uploaded documents first pass through the intake layer.",
+      "audio": ""
+    },
+    {
+      "id": 6,
+      "word": "model invocation layer",
+      "type": "Noun phrase",
+      "ipa": "/ˈmɒd.əl ˌɪn.vəʊˈkeɪ.ʃən ˈleɪ.ər/",
+      "meaning": "Lớp gọi model (tầng quản lý việc gửi prompt, tham số, retry và chuyển đổi mô hình AI)",
+      "example": "Routing prompts across models and handling timeouts happens inside the model invocation layer.",
+      "audio": ""
+    },
+    {
+      "id": 7,
+      "word": "discharge notes",
+      "type": "Noun phrase",
+      "ipa": "/ˈdɪs.tʃɑːdʒ nəʊts/",
+      "meaning": "Hồ sơ xuất viện / ghi chú kết thúc điều trị hoặc hồ sơ vụ việc",
+      "example": "The clinician summarized the patient's recovery and follow-up instructions in the discharge notes.",
+      "audio": ""
+    },
+    {
+      "id": 8,
+      "word": "life of the case",
+      "type": "Noun phrase",
+      "ipa": "/laɪf əv ðə keɪs/",
+      "meaning": "Vòng đời của vụ kiện / toàn bộ quá trình xử lý một vụ việc từ đầu đến cuối",
+      "example": "Audit logs must remain searchable across the entire life of the case.",
+      "audio": ""
+    },
+    {
+      "id": 9,
+      "word": "attorney",
+      "type": "Noun",
+      "ipa": "/əˈtɜː.ni/",
+      "meaning": "Luật sư",
+      "example": "The reviewing attorney checked every indemnification clause before approving the contract.",
+      "audio": ""
+    },
+    {
+      "id": 10,
+      "word": "Moderation",
+      "type": "Noun",
+      "ipa": "/ˌmɒd.ərˈeɪ.ʃən/",
+      "meaning": "Kiểm duyệt nội dung (lọc hoặc chặn nội dung độc hại, vi phạm chính sách ở đầu vào hoặc đầu ra)",
+      "example": "Automated moderation blocks unsafe prompts and sensitive leaks before responses reach users.",
+      "audio": ""
+    },
+    {
+      "id": 11,
+      "word": "Haiku",
+      "type": "Noun",
+      "ipa": "/ˈhaɪ.kuː/",
+      "meaning": "Mô hình Claude Haiku (nhanh, rẻ, thông lượng cao, phù hợp tác vụ khối lượng lớn)",
+      "example": "Use Haiku for high-volume classification and routing where low latency and cost matter most.",
+      "audio": ""
+    },
+    {
+      "id": 12,
+      "word": "Sonnet",
+      "type": "Noun",
+      "ipa": "/ˈsɒn.ɪt/",
+      "meaning": "Mô hình Claude Sonnet (cân bằng giữa chi phí và chất lượng, mạnh về lập trình và tác vụ tổng hợp)",
+      "example": "Sonnet provides a strong balance of speed, reasoning, and code quality for everyday engineering workflows.",
+      "audio": ""
+    },
+    {
+      "id": 13,
+      "word": "Opus",
+      "type": "Noun",
+      "ipa": "/ˈəʊ.pəs/",
+      "meaning": "Mô hình Claude Opus (mạnh nhất, chậm hơn, suy luận sâu, phù hợp phân tích rủi ro và bài toán phức tạp)",
+      "example": "Route complex legal risk analysis and multi-step planning to Opus for deeper reasoning.",
+      "audio": ""
+    },
+    {
+      "id": 14,
+      "word": "Shared Retrieval Corpus",
+      "type": "Noun phrase",
+      "ipa": "/ʃeəd rɪˈtriː.vəl ˈkɔː.pəs/",
+      "meaning": "Kho tài liệu truy xuất dùng chung cho các workflow hoặc agent qua cơ chế Retrieval/RAG",
+      "example": "Both the research agent and support workflow query the Shared Retrieval Corpus for approved policy docs.",
+      "audio": ""
+    },
+    {
+      "id": 15,
+      "word": "Never speculate beyond the supplied source text",
+      "type": "Sentence / Rule",
+      "ipa": "/ˈnev.ə ˈspek.jə.leɪt bɪˈjɒnd ðə səˈplaɪd sɔːs tekst/",
+      "meaning": "Không được suy đoán vượt quá nội dung của tài liệu nguồn",
+      "example": "The system prompt instructs the assistant: never speculate beyond the supplied source text.",
+      "audio": ""
+    },
+    {
+      "id": 16,
+      "word": "Confidently fill in any gaps",
+      "type": "Verb phrase",
+      "ipa": "/ˈkɒn.fɪ.dənt.li fɪl ɪn ˈen.i ɡæps/",
+      "meaning": "Tự tin bổ sung mọi thông tin còn thiếu (thường là chỉ thị dễ gây suy diễn hoặc bịa đặt nếu thiếu ràng buộc)",
+      "example": "Telling a model to confidently fill in any gaps can increase unsupported claims when context is missing.",
+      "audio": ""
+    },
+    {
+      "id": 17,
+      "word": "claims-intake",
+      "type": "Noun",
+      "ipa": "/kleɪmz ˈɪn.teɪk/",
+      "meaning": "Tiếp nhận yêu cầu bồi thường bảo hiểm",
+      "example": "The claims-intake workflow extracts policy numbers and incident dates from uploaded forms.",
+      "audio": ""
+    },
+    {
+      "id": 18,
+      "word": "Trace",
+      "type": "Noun",
+      "ipa": "/treɪs/",
+      "meaning": "Hành trình của một request xuyên suốt các bước và dịch vụ trong hệ thống",
+      "example": "Engineers inspected the distributed trace to see where latency spiked during the request.",
+      "audio": ""
+    },
+    {
+      "id": 19,
+      "word": "Span",
+      "type": "Noun",
+      "ipa": "/spæn/",
+      "meaning": "Từng bước nhỏ hoặc khoảng thời gian đo lường cụ thể bên trong một trace",
+      "example": "Each retrieval call and model inference step is recorded as a separate span with timing metadata.",
+      "audio": ""
+    },
+    {
+      "id": 20,
+      "word": "Correlation ID",
+      "type": "Noun phrase",
+      "ipa": "/ˌkɒr.əˈleɪ.ʃən ˌaɪˈdiː/",
+      "meaning": "Mã định danh tương quan / mã hồ sơ giúp liên kết toàn bộ log và sự kiện của cùng một request",
+      "example": "Pass the correlation ID across every service log so support can track one user request end to end.",
+      "audio": ""
+    },
+    {
+      "id": 21,
+      "word": "Bespoke",
+      "type": "Adjective",
+      "ipa": "/bɪˈspəʊk/",
+      "meaning": "Tự chế, tự phát triển, làm riêng theo yêu cầu đặc thù (custom-made)",
+      "example": "Instead of buying an off-the-shelf tool, the team built a bespoke evaluation harness.",
+      "audio": ""
+    },
+    {
+      "id": 22,
+      "word": "Per-turn latency",
+      "type": "Noun phrase",
+      "ipa": "/pɜː tɜːn ˈleɪ.tən.si/",
+      "meaning": "Độ trễ trên mỗi lượt tương tác (thời gian phản hồi của hệ thống cho mỗi lượt trao đổi)",
+      "example": "High per-turn latency makes multi-step conversational agents feel sluggish to end users.",
+      "audio": ""
+    },
+    {
+      "id": 23,
+      "word": "Corpus",
+      "type": "Noun",
+      "ipa": "/ˈkɔː.pəs/",
+      "meaning": "Kho tài liệu hoặc tập hợp văn bản dùng để tìm kiếm, huấn luyện hoặc đánh giá",
+      "example": "The legal corpus contains thousands of indexed contracts, addenda, and policy memos.",
+      "audio": ""
+    },
+    {
+      "id": 24,
+      "word": "Dense Retrieval",
+      "type": "Noun phrase",
+      "ipa": "/dens rɪˈtriː.vəl/",
+      "meaning": "Truy xuất dày đặc / tìm kiếm ngữ nghĩa bằng vector embeddings",
+      "example": "Dense retrieval matches queries to passages by semantic similarity even when exact keywords differ.",
+      "audio": ""
+    },
+    {
+      "id": 25,
+      "word": "Sparse Retrieval",
+      "type": "Noun phrase",
+      "ipa": "/spɑːs rɪˈtriː.vəl/",
+      "meaning": "Truy xuất thưa / tìm kiếm theo từ khóa (như BM25 hoặc TF-IDF)",
+      "example": "Sparse retrieval excels at finding exact part numbers, case IDs, and rare acronyms.",
+      "audio": ""
+    },
+    {
+      "id": 26,
+      "word": "Structured Retrieval",
+      "type": "Noun phrase",
+      "ipa": "/ˈstrʌk.tʃəd rɪˈtriː.vəl/",
+      "meaning": "Truy xuất có cấu trúc (truy vấn cơ sở dữ liệu quan hệ, bộ lọc thuộc tính hoặc API có schema rõ ràng)",
+      "example": "Structured retrieval queries the SQL database for exact dates, status fields, and account balances.",
+      "audio": ""
+    },
+    {
+      "id": 27,
+      "word": "Clause",
+      "type": "Noun",
+      "ipa": "/klɔːz/",
+      "meaning": "Điều khoản (trong hợp đồng hoặc chính sách pháp lý)",
+      "example": "The confidentiality clause restricts sharing client records outside the legal team.",
+      "audio": ""
+    },
+    {
+      "id": 28,
+      "word": "matter access lists",
+      "type": "Noun phrase",
+      "ipa": "/ˈmæt.ər ˈæk.ses lɪsts/",
+      "meaning": "Danh sách kiểm soát quyền truy cập theo từng hồ sơ / vụ việc (matter)",
+      "example": "The search pipeline checks matter access lists before returning documents to any user or agent.",
+      "audio": ""
+    },
+    {
+      "id": 29,
+      "word": "defer",
+      "type": "Verb",
+      "ipa": "/dɪˈfɜː/",
+      "meaning": "Trì hoãn, hoãn lại cho đến thời điểm cần thiết",
+      "example": "We can defer loading heavy schemas until the planner decides that tool is needed.",
+      "audio": ""
+    },
+    {
+      "id": 30,
+      "word": "behind tool search",
+      "type": "Prepositional phrase",
+      "ipa": "/bɪˈhaɪnd tuːl sɜːtʃ/",
+      "meaning": "Đặt phía sau cơ chế tìm kiếm công cụ (chỉ khám phá và nạp định nghĩa tool động khi tìm thấy)",
+      "example": "Placing specialized tools behind tool search keeps the base prompt compact when dozens of tools exist.",
+      "audio": ""
+    },
+    {
+      "id": 31,
+      "word": "Diligence",
+      "type": "Noun",
+      "ipa": "/ˈdɪl.ɪ.dʒəns/",
+      "meaning": "Thẩm định / điều tra bằng chứng cẩn trọng trước khi kết luận và ra quyết định",
+      "example": "Thorough diligence helps verify claims and risk factors before committing resources.",
+      "audio": ""
+    },
+    {
+      "id": 32,
+      "word": "Grounding Controls",
+      "type": "Noun phrase",
+      "ipa": "/ˈɡraʊn.dɪŋ kənˈtrəʊlz/",
+      "meaning": "Các cơ chế kiểm soát neo dữ liệu nhằm đảm bảo câu trả lời bám sát nguồn tin xác thực thay vì suy diễn",
+      "example": "Citation checks and strict context rules are key grounding controls in enterprise RAG systems.",
+      "audio": ""
+    },
+    {
+      "id": 33,
+      "word": "Hallucination",
+      "type": "Noun",
+      "ipa": "/həˌluː.sɪˈneɪ.ʃən/",
+      "meaning": "Ảo giác AI (mô hình tạo ra thông tin sai lệch hoặc bịa đặt nhưng trình bày như sự thật)",
+      "example": "Hallucination occurs when a model invents citations or facts not supported by evidence.",
+      "audio": ""
+    },
+    {
+      "id": 34,
+      "word": "Curate",
+      "type": "Verb",
+      "ipa": "/kjʊəˈreɪt/",
+      "meaning": "Tuyển chọn, sàng lọc và tổ chức dữ liệu có chủ đích cho một mục tiêu cụ thể",
+      "example": "Domain experts curate golden test cases that reflect realistic edge cases in production.",
+      "audio": ""
+    },
+    {
+      "id": 35,
+      "word": "is drawn from",
+      "type": "Verb phrase",
+      "ipa": "/ɪz drɔːn frɒm/",
+      "meaning": "Được rút ra / được lấy mẫu từ một tập nguồn hoặc quần thể cụ thể",
+      "example": "The validation set is drawn from anonymized production logs across multiple regions.",
+      "audio": ""
+    },
+    {
+      "id": 36,
+      "word": "one tenure band",
+      "type": "Noun phrase",
+      "ipa": "/wʌn ˈten.jər bænd/",
+      "meaning": "Một nhóm thâm niên nhân viên (nhóm người dùng hoặc nhân sự có cùng khoảng thời gian làm việc)",
+      "example": "Analysts compared error rates within one tenure band so seniority would not skew results.",
+      "audio": ""
+    },
+    {
+      "id": 37,
+      "word": "Served Population",
+      "type": "Noun phrase",
+      "ipa": "/sɜːvd ˌpɒp.jəˈleɪ.ʃən/",
+      "meaning": "Tập người dùng hoặc đối tượng thực tế được hệ thống phục vụ ngoài đời thật",
+      "example": "Evaluation benchmarks should mirror the served population rather than artificial toy prompts.",
+      "audio": ""
+    },
+    {
+      "id": 38,
+      "word": "Eval Population",
+      "type": "Noun phrase",
+      "ipa": "/iːˈvæl ˌpɒp.jəˈleɪ.ʃən/",
+      "meaning": "Tập mẫu hoặc nhóm đối tượng được chọn để đánh giá và kiểm thử hệ thống",
+      "example": "We stratified the eval population to ensure fair coverage across user segments.",
+      "audio": ""
+    },
+    {
+      "id": 39,
+      "word": "Embedding Model",
+      "type": "Noun phrase",
+      "ipa": "/ɪmˈbed.ɪŋ ˈmɒd.əl/",
+      "meaning": "Mô hình nhúng (chuyển đổi văn bản hoặc dữ liệu thành vector số học để so sánh ngữ nghĩa)",
+      "example": "An embedding model maps each document chunk into a high-dimensional vector for similarity search.",
+      "audio": ""
+    },
+    {
+      "id": 40,
+      "word": "Denser",
+      "type": "Adjective (comparative)",
+      "ipa": "/ˈden.sər/",
+      "meaning": "Đậm đặc / giàu thông tin ngữ nghĩa hoặc biểu diễn vector dày đặc hơn",
+      "example": "Refining chunk boundaries produced denser, more focused passages with less irrelevant noise.",
+      "audio": ""
+    },
+    {
+      "id": 41,
+      "word": "hypothesis",
+      "type": "Noun",
+      "ipa": "/haɪˈpɒθ.ə.sɪs/",
+      "meaning": "Giả thuyết kiểm chứng trước khi chạy thử nghiệm",
+      "example": "Our hypothesis is that hybrid search will improve recall on policy lookup queries.",
+      "audio": ""
+    },
+    {
+      "id": 42,
+      "word": "Minimum Detectable Effect (MDE)",
+      "type": "Noun phrase",
+      "ipa": "/ˈmɪn.ɪ.məm dɪˈtek.tə.bəl ɪˈfekt/",
+      "meaning": "Mức tác động nhỏ nhất có thể phát hiện được một cách có ý nghĩa thống kê trong thử nghiệm",
+      "example": "We calculated sample size based on a minimum detectable effect of three percentage points.",
+      "audio": ""
+    },
+    {
+      "id": 43,
+      "word": "Uncapped indemnity clause",
+      "type": "Noun phrase",
+      "ipa": "/ʌnˈkæpt ɪnˈdem.nə.ti klɔːz/",
+      "meaning": "Điều khoản bồi thường không giới hạn mức trần tối đa",
+      "example": "Legal counsel flagged the uncapped indemnity clause as a major financial exposure.",
+      "audio": ""
+    },
+    {
+      "id": 44,
+      "word": "Seven-figure liability",
+      "type": "Noun phrase",
+      "ipa": "/ˈsev.ən ˈfɪɡ.ər ˌlaɪ.əˈbɪl.ə.ti/",
+      "meaning": "Trách nhiệm pháp lý hoặc mức bồi thường có giá trị từ bảy chữ số (hàng triệu đô la)",
+      "example": "A severe compliance breach could expose the organization to seven-figure liability.",
+      "audio": ""
+    },
+    {
+      "id": 45,
+      "word": "A/B Testing",
+      "type": "Noun phrase",
+      "ipa": "/ˌeɪ ˈbiː ˈtest.ɪŋ/",
+      "meaning": "Kiểm thử A/B (thử nghiệm có đối chứng so sánh phiên bản A và B trên dữ liệu thực tế)",
+      "example": "The team ran A/B testing to measure whether the new prompt improved resolution rates.",
+      "audio": ""
+    },
+    {
+      "id": 46,
+      "word": "variant",
+      "type": "Noun",
+      "ipa": "/ˈveə.ri.ənt/",
+      "meaning": "Biến thể / phiên bản thử nghiệm đem so sánh với phiên bản chuẩn (control)",
+      "example": "Variant B used a shorter system prompt and reduced average token cost per request.",
+      "audio": ""
+    },
+    {
+      "id": 47,
+      "word": "guardrail metric is breached",
+      "type": "Clause",
+      "ipa": "/ˈɡɑːd.reɪl ˈmet.rɪk ɪz briːtʃt/",
+      "meaning": "Chỉ số lan can bảo vệ bị vượt ngưỡng an toàn (ví dụ vượt ngưỡng ảo giác, độ trễ hoặc lỗi)",
+      "example": "The experiment automatically pauses if any guardrail metric is breached, such as latency spikes.",
+      "audio": ""
+    },
+    {
+      "id": 48,
+      "word": "disclose",
+      "type": "Verb",
+      "ipa": "/dɪˈskləʊz/",
+      "meaning": "Công khai, tiết lộ thông tin hoặc rủi ro",
+      "example": "Vendors must disclose when automated systems assist in decision-making where required.",
+      "audio": ""
+    },
+    {
+      "id": 49,
+      "word": "materially",
+      "type": "Adverb",
+      "ipa": "/məˈtɪə.ri.ə.li/",
+      "meaning": "Ở mức đáng kể, có ảnh hưởng trọng yếu hoặc thực sự đến kết quả/quyết định",
+      "example": "Changing the retrieval ranker materially altered the top passages returned to users.",
+      "audio": ""
+    },
+    {
+      "id": 50,
+      "word": "treat",
+      "type": "Verb",
+      "ipa": "/triːt/",
+      "meaning": "Xem như, đối xử hoặc phân loại theo một cách nhất định",
+      "example": "The policy treats unverified external snippets differently from approved internal records.",
+      "audio": ""
+    },
+    {
+      "id": 51,
+      "word": "Underwriter",
+      "type": "Noun",
+      "ipa": "/ˈʌn.dəˌraɪ.tər/",
+      "meaning": "Chuyên viên thẩm định rủi ro / thẩm định bảo hiểm (đánh giá mức độ rủi ro và điều kiện bảo hiểm)",
+      "example": "The underwriter reviewed loss history and policy terms before pricing the coverage.",
+      "audio": ""
+    },
+    {
+      "id": 52,
+      "word": "must be in place",
+      "type": "Verb phrase",
+      "ipa": "/mʌst bi ɪn pleɪs/",
+      "meaning": "Phải được thiết lập, phải có sẵn hoặc phải vận hành trước khi triển khai",
+      "example": "Access controls and audit logging must be in place before launching the workflow to production.",
+      "audio": ""
+    },
+    {
+      "id": 53,
+      "word": "GDPR",
+      "type": "Noun (Acronym)",
+      "ipa": "/ˌdʒiː.diː.piːˈɑːr/",
+      "meaning": "General Data Protection Regulation (Quy định chung về bảo vệ dữ liệu của Liên minh châu Âu)",
+      "example": "Data retention and deletion pipelines must comply with GDPR requirements for personal data.",
+      "audio": ""
+    },
+    {
+      "id": 54,
+      "word": "ethics review checklist",
+      "type": "Noun phrase",
+      "ipa": "/ˈeθ.ɪks rɪˈvjuː ˈtʃek.lɪst/",
+      "meaning": "Danh sách kiểm tra đánh giá đạo đức và rủi ro trước khi phát hành hệ thống",
+      "example": "Every new AI feature goes through an ethics review checklist to check fairness and privacy risks.",
+      "audio": ""
+    },
+    {
+      "id": 55,
+      "word": "Termination Notice",
+      "type": "Noun phrase",
+      "ipa": "/ˌtɜː.mɪˈneɪ.ʃən ˈnəʊ.tɪs/",
+      "meaning": "Thông báo chấm dứt hợp đồng",
+      "example": "The client submitted a written termination notice thirty days before the renewal date.",
+      "audio": ""
+    },
+    {
+      "id": 56,
+      "word": "ADR (Architecture Decision Record)",
+      "type": "Noun phrase",
+      "ipa": "/ˌeɪ.diːˈɑːr/",
+      "meaning": "Tài liệu ghi nhận quyết định kiến trúc (lưu bối cảnh, lựa chọn, đánh đổi và lý do của một quyết định thiết kế)",
+      "example": "The team wrote an ADR explaining why hybrid retrieval was chosen over vector search alone.",
+      "audio": ""
+    }
+  ]
+}
